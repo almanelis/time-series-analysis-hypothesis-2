@@ -1,0 +1,4 @@
+window_id,n_series_train,n_rows_train,n_rows_test,horizon_per_series
+0,146,331062,2044,14.0
+1,146,333106,2044,14.0
+2,146,335150,2044,14.0

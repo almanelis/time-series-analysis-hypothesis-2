@@ -1,0 +1,4 @@
+data/**/*.csv
+data/**/*.p
+data/**/*.zip
+__pycache__/
